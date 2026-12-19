@@ -6,14 +6,13 @@ Static GitHub Pages site for the Night5449791 projects. There is **no build step
 
 ```
 .
-├── index.html            # landing page linking to both projects
+├── index.html            # landing page linking to InhalerV4
 ├── shared.css            # compiled Tailwind CSS (prepared; do not edit here)
 ├── fonts/                # local Inter / Fira Code fonts referenced by shared.css
 ├── assets/               # images used by the landing page
-├── inhalerv4/
-│   ├── index.html        # InhalerV4 project page
-│   └── img/              # InhalerV4 logos (light + dark variants)
-└── nightstrap/           # Nightstrap project site (v3.3.1)
+└── inhalerv4/
+    ├── index.html        # InhalerV4 project page
+    └── img/              # InhalerV4 logos (light + dark variants)
 ```
 
 `shared.css` contains the compiled Tailwind utilities and design tokens (`:root` / `.dark`). Subpages reference it as `../shared.css`; font URLs inside it are resolved relative to the CSS file, so the same stylesheet works from the root and from subdirectories.
